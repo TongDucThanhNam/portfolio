@@ -9,38 +9,179 @@
 // Additionally, you should also exclude this file from your linter and/or formatter to prevent it from being checked or modified.
 
 import { Route as rootRouteImport } from './routes/__root'
+import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as ProjectsIndexRouteImport } from './routes/projects/index'
+import { Route as ProjectsWebCopilotRouteImport } from './routes/projects/web-copilot'
+import { Route as ProjectsSellerKeyboardRouteImport } from './routes/projects/seller-keyboard'
+import { Route as ProjectsSeek2mp4RouteImport } from './routes/projects/seek2mp4'
+import { Route as ProjectsNovaArkRouteImport } from './routes/projects/nova-ark'
+import { Route as ProjectsMdxVaultRouteImport } from './routes/projects/mdx-vault'
+import { Route as ProjectsLinkSaverRouteImport } from './routes/projects/link-saver'
+import { Route as ProjectsAstrohomeRouteImport } from './routes/projects/astrohome'
+import { Route as ProjectsAiChatbotTreeRouteImport } from './routes/projects/ai-chatbot-tree'
 
+const PrivacyRoute = PrivacyRouteImport.update({
+  id: '/privacy',
+  path: '/privacy',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ProjectsIndexRoute = ProjectsIndexRouteImport.update({
+  id: '/projects/',
+  path: '/projects/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsWebCopilotRoute = ProjectsWebCopilotRouteImport.update({
+  id: '/projects/web-copilot',
+  path: '/projects/web-copilot',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsSellerKeyboardRoute = ProjectsSellerKeyboardRouteImport.update({
+  id: '/projects/seller-keyboard',
+  path: '/projects/seller-keyboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsSeek2mp4Route = ProjectsSeek2mp4RouteImport.update({
+  id: '/projects/seek2mp4',
+  path: '/projects/seek2mp4',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsNovaArkRoute = ProjectsNovaArkRouteImport.update({
+  id: '/projects/nova-ark',
+  path: '/projects/nova-ark',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsMdxVaultRoute = ProjectsMdxVaultRouteImport.update({
+  id: '/projects/mdx-vault',
+  path: '/projects/mdx-vault',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsLinkSaverRoute = ProjectsLinkSaverRouteImport.update({
+  id: '/projects/link-saver',
+  path: '/projects/link-saver',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsAstrohomeRoute = ProjectsAstrohomeRouteImport.update({
+  id: '/projects/astrohome',
+  path: '/projects/astrohome',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProjectsAiChatbotTreeRoute = ProjectsAiChatbotTreeRouteImport.update({
+  id: '/projects/ai-chatbot-tree',
+  path: '/projects/ai-chatbot-tree',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/privacy': typeof PrivacyRoute
+  '/projects/ai-chatbot-tree': typeof ProjectsAiChatbotTreeRoute
+  '/projects/astrohome': typeof ProjectsAstrohomeRoute
+  '/projects/link-saver': typeof ProjectsLinkSaverRoute
+  '/projects/mdx-vault': typeof ProjectsMdxVaultRoute
+  '/projects/nova-ark': typeof ProjectsNovaArkRoute
+  '/projects/seek2mp4': typeof ProjectsSeek2mp4Route
+  '/projects/seller-keyboard': typeof ProjectsSellerKeyboardRoute
+  '/projects/web-copilot': typeof ProjectsWebCopilotRoute
+  '/projects/': typeof ProjectsIndexRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/privacy': typeof PrivacyRoute
+  '/projects/ai-chatbot-tree': typeof ProjectsAiChatbotTreeRoute
+  '/projects/astrohome': typeof ProjectsAstrohomeRoute
+  '/projects/link-saver': typeof ProjectsLinkSaverRoute
+  '/projects/mdx-vault': typeof ProjectsMdxVaultRoute
+  '/projects/nova-ark': typeof ProjectsNovaArkRoute
+  '/projects/seek2mp4': typeof ProjectsSeek2mp4Route
+  '/projects/seller-keyboard': typeof ProjectsSellerKeyboardRoute
+  '/projects/web-copilot': typeof ProjectsWebCopilotRoute
+  '/projects': typeof ProjectsIndexRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/privacy': typeof PrivacyRoute
+  '/projects/ai-chatbot-tree': typeof ProjectsAiChatbotTreeRoute
+  '/projects/astrohome': typeof ProjectsAstrohomeRoute
+  '/projects/link-saver': typeof ProjectsLinkSaverRoute
+  '/projects/mdx-vault': typeof ProjectsMdxVaultRoute
+  '/projects/nova-ark': typeof ProjectsNovaArkRoute
+  '/projects/seek2mp4': typeof ProjectsSeek2mp4Route
+  '/projects/seller-keyboard': typeof ProjectsSellerKeyboardRoute
+  '/projects/web-copilot': typeof ProjectsWebCopilotRoute
+  '/projects/': typeof ProjectsIndexRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/privacy'
+    | '/projects/ai-chatbot-tree'
+    | '/projects/astrohome'
+    | '/projects/link-saver'
+    | '/projects/mdx-vault'
+    | '/projects/nova-ark'
+    | '/projects/seek2mp4'
+    | '/projects/seller-keyboard'
+    | '/projects/web-copilot'
+    | '/projects/'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/privacy'
+    | '/projects/ai-chatbot-tree'
+    | '/projects/astrohome'
+    | '/projects/link-saver'
+    | '/projects/mdx-vault'
+    | '/projects/nova-ark'
+    | '/projects/seek2mp4'
+    | '/projects/seller-keyboard'
+    | '/projects/web-copilot'
+    | '/projects'
+  id:
+    | '__root__'
+    | '/'
+    | '/privacy'
+    | '/projects/ai-chatbot-tree'
+    | '/projects/astrohome'
+    | '/projects/link-saver'
+    | '/projects/mdx-vault'
+    | '/projects/nova-ark'
+    | '/projects/seek2mp4'
+    | '/projects/seller-keyboard'
+    | '/projects/web-copilot'
+    | '/projects/'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  PrivacyRoute: typeof PrivacyRoute
+  ProjectsAiChatbotTreeRoute: typeof ProjectsAiChatbotTreeRoute
+  ProjectsAstrohomeRoute: typeof ProjectsAstrohomeRoute
+  ProjectsLinkSaverRoute: typeof ProjectsLinkSaverRoute
+  ProjectsMdxVaultRoute: typeof ProjectsMdxVaultRoute
+  ProjectsNovaArkRoute: typeof ProjectsNovaArkRoute
+  ProjectsSeek2mp4Route: typeof ProjectsSeek2mp4Route
+  ProjectsSellerKeyboardRoute: typeof ProjectsSellerKeyboardRoute
+  ProjectsWebCopilotRoute: typeof ProjectsWebCopilotRoute
+  ProjectsIndexRoute: typeof ProjectsIndexRoute
 }
 
 declare module '@tanstack/react-router' {
   interface FileRoutesByPath {
+    '/privacy': {
+      id: '/privacy'
+      path: '/privacy'
+      fullPath: '/privacy'
+      preLoaderRoute: typeof PrivacyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/': {
       id: '/'
       path: '/'
@@ -48,11 +189,84 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/projects/': {
+      id: '/projects/'
+      path: '/projects'
+      fullPath: '/projects/'
+      preLoaderRoute: typeof ProjectsIndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/web-copilot': {
+      id: '/projects/web-copilot'
+      path: '/projects/web-copilot'
+      fullPath: '/projects/web-copilot'
+      preLoaderRoute: typeof ProjectsWebCopilotRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/seller-keyboard': {
+      id: '/projects/seller-keyboard'
+      path: '/projects/seller-keyboard'
+      fullPath: '/projects/seller-keyboard'
+      preLoaderRoute: typeof ProjectsSellerKeyboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/seek2mp4': {
+      id: '/projects/seek2mp4'
+      path: '/projects/seek2mp4'
+      fullPath: '/projects/seek2mp4'
+      preLoaderRoute: typeof ProjectsSeek2mp4RouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/nova-ark': {
+      id: '/projects/nova-ark'
+      path: '/projects/nova-ark'
+      fullPath: '/projects/nova-ark'
+      preLoaderRoute: typeof ProjectsNovaArkRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/mdx-vault': {
+      id: '/projects/mdx-vault'
+      path: '/projects/mdx-vault'
+      fullPath: '/projects/mdx-vault'
+      preLoaderRoute: typeof ProjectsMdxVaultRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/link-saver': {
+      id: '/projects/link-saver'
+      path: '/projects/link-saver'
+      fullPath: '/projects/link-saver'
+      preLoaderRoute: typeof ProjectsLinkSaverRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/astrohome': {
+      id: '/projects/astrohome'
+      path: '/projects/astrohome'
+      fullPath: '/projects/astrohome'
+      preLoaderRoute: typeof ProjectsAstrohomeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/projects/ai-chatbot-tree': {
+      id: '/projects/ai-chatbot-tree'
+      path: '/projects/ai-chatbot-tree'
+      fullPath: '/projects/ai-chatbot-tree'
+      preLoaderRoute: typeof ProjectsAiChatbotTreeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  PrivacyRoute: PrivacyRoute,
+  ProjectsAiChatbotTreeRoute: ProjectsAiChatbotTreeRoute,
+  ProjectsAstrohomeRoute: ProjectsAstrohomeRoute,
+  ProjectsLinkSaverRoute: ProjectsLinkSaverRoute,
+  ProjectsMdxVaultRoute: ProjectsMdxVaultRoute,
+  ProjectsNovaArkRoute: ProjectsNovaArkRoute,
+  ProjectsSeek2mp4Route: ProjectsSeek2mp4Route,
+  ProjectsSellerKeyboardRoute: ProjectsSellerKeyboardRoute,
+  ProjectsWebCopilotRoute: ProjectsWebCopilotRoute,
+  ProjectsIndexRoute: ProjectsIndexRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

@@ -38,7 +38,11 @@ export type ProjectVisual =
 	| "tree"
 	| "mobile"
 	| "commerce"
-	| "recommendation";
+	| "recommendation"
+	| "game"
+	| "video"
+	| "tv"
+	| "notes";
 
 export type Project = {
 	name: string;
@@ -50,6 +54,7 @@ export type Project = {
 	highlights: string[];
 	href?: string;
 	linkLabel?: string;
+	caseStudy?: string;
 	cursor: string;
 	visual: ProjectVisual;
 	featured: boolean;

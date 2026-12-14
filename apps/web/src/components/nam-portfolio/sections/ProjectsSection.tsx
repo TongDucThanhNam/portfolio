@@ -172,6 +172,15 @@ export function ProjectsSection() {
 									<p className="mt-4 max-w-[43ch] text-[0.88rem] leading-7 text-ink-soft lg:mt-0">
 										{note.summary}
 									</p>
+									{project.caseStudy && (
+										<a
+											href={project.caseStudy}
+											className="mt-4 inline-flex min-h-11 items-center gap-5 border-b border-rebar font-mono text-[0.62rem] uppercase tracking-[0.08em] transition-colors hover:text-rebar"
+										>
+											Read the case study
+											<span aria-hidden="true">→</span>
+										</a>
+									)}
 									<BuildDetails project={project} />
 								</div>
 							</div>
@@ -192,7 +201,7 @@ export function ProjectsSection() {
 						Also on the desk<span className="text-rebar">.</span>
 					</h3>
 					<p className="shrink-0 font-mono text-[0.6rem] uppercase tracking-[0.12em] text-ink-soft">
-						06 more projects
+						{String(archiveProjects.length).padStart(2, "0")} more projects
 					</p>
 				</header>
 				<div className="border-t border-ink/30">
@@ -237,6 +246,15 @@ export function ProjectsSection() {
 											<li key={point}>{point}</li>
 										))}
 									</ul>
+									{project.caseStudy && (
+										<a
+											href={project.caseStudy}
+											className="mt-5 mr-6 inline-flex min-h-11 items-center gap-5 border-b border-rebar font-mono text-[0.62rem] uppercase tracking-[0.08em] transition-colors hover:text-rebar"
+										>
+											Read the case study
+											<span aria-hidden="true">→</span>
+										</a>
+									)}
 									{project.href ? (
 										<a
 											href={project.href}
